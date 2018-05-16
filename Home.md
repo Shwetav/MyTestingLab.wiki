@@ -8,3 +8,4 @@ Welcome to the MyTestingLab wiki!
 ## 5.Automation Framework 
 ## 6.Report Template
 ## 7.Challenge/issues faced during automation
+## 8.Tools/Scripting language
