@@ -5,5 +5,6 @@ Welcome to the MyTestingLab wiki!
 ## 2.Automation Best Practices
 ## 3.Locator identifications - Best Practices
 ## 4.Automation Checklists
-## 5.Report Template
-## 6.Automation Framework 
+## 5.Automation Framework 
+## 6.Report Template
+## 7.Challenge/issues faced during automation
